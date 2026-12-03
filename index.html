@@ -102,6 +102,10 @@
       <section class="managers">
         <div class="managers__header">
           <span class="managers__count" id="managers-count">0 managers</span>
+          <span class="managers__compare-hint">
+            <span class="managers__compare-hint-icon" aria-hidden="true">+</span>
+            Select up to 3 managers to compare
+          </span>
         </div>
 
         <div class="managers__content">
@@ -194,6 +198,27 @@
       </tbody>
     </table>
   </div>
+
+  <!-- Compare bar: shown while at least one manager is selected for comparison -->
+  <div class="compare-bar" id="compare-bar" role="region" aria-label="Managers selected for comparison" hidden>
+    <div class="compare-bar__slots" id="compare-bar-slots"></div>
+    <div class="compare-bar__actions">
+      <span class="compare-bar__hint" id="compare-bar-hint" aria-live="polite"></span>
+      <button type="button" class="compare-bar__clear" id="compare-clear">Clear</button>
+      <button type="button" class="compare-bar__open" id="compare-open" disabled>Compare</button>
+    </div>
+  </div>
+
+  <!-- Compare dialog: side-by-side view of the selected managers -->
+  <dialog class="compare-dialog" id="compare-dialog" aria-labelledby="compare-dialog-title">
+    <div class="compare-dialog__panel">
+      <header class="compare-dialog__header">
+        <h2 class="compare-dialog__title" id="compare-dialog-title">Compare Managers</h2>
+        <button type="button" class="compare-dialog__close" id="compare-dialog-close" aria-label="Close comparison">&times;</button>
+      </header>
+      <div class="compare-dialog__body" id="compare-dialog-body"></div>
+    </div>
+  </dialog>
 
   <script src="js/app.js"></script>
   <!-- Google tag (gtag.js) -->
