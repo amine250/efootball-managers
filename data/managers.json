@@ -1450,5 +1450,24 @@
       "overload": 88
     },
     "linkUpPlays": ["Over-the-Top Pass B", "Diagonal Long Pass A"]
+  },
+  {
+    "id": "hflick3",
+    "name": "Hansi Flick",
+    "photo": "data/photos/flick3.webp",
+    "releaseDate": "2026-12-03",
+    "boosterEffects": [
+      { "stat": "Finishing", "value": "+1" },
+      { "stat": "Attacking Awareness", "value": "+1" }
+    ],
+    "teamPlaystyleProficiency": {
+      "possessionGame": 90,
+      "quickCounter": 90,
+      "longBallCounter": 65,
+      "outWide": 60,
+      "longBall": 51,
+      "overload": 70
+    },
+    "linkUpPlays": ["Over-the-Top Pass C", "Breakthrough Pass D"]
   }
 ]
