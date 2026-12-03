@@ -14,6 +14,7 @@ A web application for browsing and filtering eFootball managers to help you make
   - Long Ball
 - **Booster Effect Filter** - Find managers by their stat boosts
 - **Link-Up Play Filter** - Filter by link-up play availability
+- **Compare** - Select up to 3 managers and compare them side by side, with the best rating per playstyle highlighted. The selection is kept in the URL (`#compare=id1,id2`), so a comparison can be shared as a link
 - **Playstyle Guide** - Quick reference for counter-tactics against opponent playstyles
 
 ## Project Structure
