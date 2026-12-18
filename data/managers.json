@@ -1469,5 +1469,24 @@
       "overload": 70
     },
     "linkUpPlays": ["Over-the-Top Pass C", "Breakthrough Pass D"]
+  },
+  {
+    "id": "pguardiola3",
+    "name": "Pep Guardiola",
+    "photo": "data/photos/guardiola3.webp",
+    "releaseDate": "2026-12-17",
+    "boosterEffects": [
+      { "stat": "Ball Control", "value": "+1" },
+      { "stat": "Tight Possession", "value": "+1" }
+    ],
+    "teamPlaystyleProficiency": {
+      "possessionGame": 71,
+      "quickCounter": 68,
+      "longBallCounter": 55,
+      "outWide": 90,
+      "longBall": 52,
+      "overload": 90
+    },
+    "linkUpPlays": ["Breakthrough Pass C", "1-2 Cut-in B"]
   }
 ]
