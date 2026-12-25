@@ -1488,5 +1488,43 @@
       "overload": 90
     },
     "linkUpPlays": ["Breakthrough Pass C", "1-2 Cut-in B"]
+  },
+  {
+    "id": "yuzo",
+    "name": "Funakoshi Yuzo",
+    "photo": "data/photos/yuzo.webp",
+    "releaseDate": "2026-12-24",
+    "boosterEffects": [
+      { "stat": "Stamina", "value": "+1" },
+      { "stat": "Physical Contact", "value": "+1" }
+    ],
+    "teamPlaystyleProficiency": {
+      "possessionGame": 72,
+      "quickCounter": 85,
+      "longBallCounter": 88,
+      "outWide": 64,
+      "longBall": 70,
+      "overload": 72
+    },
+    "linkUpPlays": ["Breakthrough Pass D", "Over-the-Top Pass A"]
+  },
+  {
+    "id": "naoki",
+    "name": "Mori Naoki",
+    "photo": "data/photos/naoki.webp",
+    "releaseDate": "2026-12-24",
+    "boosterEffects": [
+      { "stat": "Finishing", "value": "+1" },
+      { "stat": "Aggression", "value": "+1" }
+    ],
+    "teamPlaystyleProficiency": {
+      "possessionGame": 61,
+      "quickCounter": 70,
+      "longBallCounter": 88,
+      "outWide": 73,
+      "longBall": 88,
+      "overload": 66
+    },
+    "linkUpPlays": ["1-2 Cut-in A", "Aggressive Centring B"]
   }
 ]
